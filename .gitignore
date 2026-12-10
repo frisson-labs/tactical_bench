@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+live_runs/
+traces/
+brief.md
